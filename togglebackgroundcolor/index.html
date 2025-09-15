@@ -1,0 +1,46 @@
+
+<!-- Toggle background color -->
+<!-- 2) A button should toggle the background color between white and black. -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body{
+      background-color: white;
+      color:black;
+      text-align: center;
+      
+    }
+
+    button{
+      padding: 20px 30px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+  </style>
+  <body>
+       <button id="toggleBtn">Toggle background</button>
+
+       <script>
+        const btn= document.getElementById("toggleBtn");
+
+        btn.addEventListener("click", () => {
+          // check current Background
+
+          if(document.body.style.backgroundColor === "black"){
+              document.body.style.backgroundColor = "white"
+             document.body.style.color ="Black";
+        } else{
+          document.body.style.backgroundColor = "black";
+          document.body.style.color ="White";
+        }
+      
+      }); 
+       </script>
+  </body>
+</html>
